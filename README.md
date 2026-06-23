@@ -12,7 +12,7 @@ The summary ([`Assembly-Lab-Summary.pdf`](./Assembly-Lab-Summary.pdf)) covers:
 - **Control Flow** — Conditional/unconditional jumps, loops, and comparisons
 - **Procedures** — Subroutines, the stack, and parameter passing
 - **I/O & Interrupts** — DOS interrupt (INT 21h) services for input and output
-- **Tooling** — MASM assembler with DOS environment
+- **Tooling** — DOSBOX
 
 ## Usage
 
